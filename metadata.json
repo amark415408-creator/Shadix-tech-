@@ -1,0 +1,6 @@
+{
+  "name": "SHADIX ESPORTS",
+  "description": "Free Fire India competitive tournament platform with team captain registration, manual UPI payment approval, live match leaderboards, Room ID and password delivery, and admin/moderator management tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

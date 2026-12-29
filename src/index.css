@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-void: #07050E;
+  --color-surface: #100B1D;
+  --color-panel: #17102B;
+  --color-edge: #2E1B54;
+  --color-purple-neon: #9333EA;
+  --color-purple-bright: #A855F7;
+  --color-gold: #F59E0B;
+  --color-emerald-neon: #10B981;
+  --color-blue-neon: #3B82F6;
+}
+
+@layer base {
+  html {
+    background-color: #07050E;
+    color: #F5F3FF;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse 80% 45% at 50% -10%, rgba(147, 51, 234, 0.22), transparent 65%),
+      radial-gradient(ellipse 40% 30% at 95% 20%, rgba(59, 130, 246, 0.10), transparent 60%),
+      #07050E;
+    color: #F5F3FF;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.neon-card {
+  background: #100B1D;
+  border: 1px solid #2E1B54;
+  box-shadow: 0 0 24px -12px rgba(147, 51, 234, 0.35);
+}
+
+.neon-card:hover {
+  border-color: rgba(168, 85, 247, 0.65);
+}
+
+.neon-btn {
+  background: linear-gradient(90deg, #7E22CE 0%, #9333EA 50%, #A855F7 100%);
+  color: #FFFFFF;
+  box-shadow: 0 0 20px -6px rgba(168, 85, 247, 0.65);
+}
+
+.neon-btn:hover {
+  filter: brightness(1.1);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07050E;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E1B54;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #581C87;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

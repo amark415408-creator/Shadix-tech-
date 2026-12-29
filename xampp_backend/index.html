@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHADIX ESPORTS — XAMPP PHP/MySQL Starter Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">SHADIX <span>ESPORTS</span></div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#setup">XAMPP Setup</a>
+      <a href="#api">API Endpoints</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Free Fire India <span>Tournament Backend</span></h1>
+      <p>Drop-in XAMPP PHP 8+ &amp; MySQL 8+ portal with role-based auth, wallet Add Money / Withdraw, 15-minute pre-match Room ID gate, notifications, support tickets, and admin management.</p>
+      <div class="cta-row">
+        <a class="btn-neon" href="schema.sql">Download schema.sql</a>
+        <a class="btn-ghost" href="README.md">View Setup Guide</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <article class="card blue"><h3>Auth &amp; RBAC</h3><p>BCrypt login, signup, forgot/reset password, and role checks for participant, captain, moderator, and admin.</p></article>
+      <article class="card gold"><h3>Wallet System</h3><p>Manual UPI Add Money deposits and atomic Withdrawal balance debits with automatic refund on rejection.</p></article>
+      <article class="card green"><h3>15-Min Room Gate</h3><p>Server-side check releases custom Room ID &amp; Password strictly 15 minutes before match start unless admin overrides.</p></article>
+      <article class="card purple"><h3>Admin Console API</h3><p>Broadcast notifications, review UPI entries, manage tournaments, reply to support tickets, and audit actions.</p></article>
+    </section>
+
+    <section id="setup" class="panel">
+      <h2>Quick XAMPP Setup</h2>
+      <ol>
+        <li>Copy the <code>xampp_backend</code> folder into <code>C:\xampp\htdocs\shadix_esports\</code>.</li>
+        <li>Start <strong>Apache</strong> and <strong>MySQL</strong> in the XAMPP Control Panel.</li>
+        <li>Import <code>schema.sql</code> via <code>http://localhost/phpmyadmin</code>.</li>
+        <li>Configure DB credentials in <code>config.php</code> (use env vars in production).</li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>
